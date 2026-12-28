@@ -103,7 +103,6 @@ footer .panel{border:0}
 .menu>*:nth-child(3n):nth-child(n){background-image:repeating-linear-gradient(45deg,#f7a8c430 0 10px,#0000 10px 22px);background-size:auto}
 footer .panel::before{background:radial-gradient(ellipse 50% 100% at 50% 100%,var(--pink) 98%,#0000) 0 0/32px 16px;background-repeat:round no-repeat}
 
-/* link page */
 main.links{max-width:520px;padding:32px 20px 8px;text-align:center}
 .links h1{font-size:clamp(2.6rem,11vw,3.8rem)}
 .avatar{width:132px;height:132px;border-radius:50%;background:var(--card);border:4px dashed #ee82a8;padding:18px;margin:0 auto 14px;display:block}
