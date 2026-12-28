@@ -39,7 +39,7 @@ nav a[aria-current]{background-color:var(--pink)}
 button:hover,.btn:hover,nav a:hover{transform:translateY(-2px)}
 button:active,.btn:active,nav a:active{transform:scale(.95)}
 button:focus-visible,.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-@font-face{font-family:Mochi;src:url("mochibold.ttf") format("truetype");font-display:swap}
+@font-face{font-family:Mochi;src:url("mochibop.ttf") format("truetype");font-display:swap}
 body,button,.btn{font-family:Mochi,Nunito,system-ui,sans-serif}
 h1,h2,h3{line-height:1.35}
 footer .panel{max-width:1000px;margin:auto}
@@ -114,3 +114,19 @@ main.links{max-width:520px;padding:32px 20px 8px;text-align:center}
 .list .btn:nth-child(3n){background-color:var(--butter)}
 .links-foot{font-size:.9rem}
 nav.list{width:auto;max-width:none;margin:28px 0 8px;padding:0;background:none;border:0;box-shadow:none;border-radius:0;flex-wrap:nowrap}
+
+body::before{inset:auto;top:-50vmax;left:-50vmax;width:200vmax;height:200vmax}
+@supports (height:1lvmax){
+  body::before{top:-50lvmax;left:-50lvmax;width:200lvmax;height:200lvmax}
+}
+
+@media(prefers-color-scheme:dark){
+  :root{--bg:#24121c;--card:#3b1f30;--ink:#ffe3ee}
+  body::before{opacity:.18}
+  body::after{opacity:.2}
+  .panel,.wide{border-color:#b85a80}
+  .avatar{border-color:#b85a80}
+  .list .btn.btn{background:#4a2439;border-color:#c96a92;outline:0;box-shadow:0 5px 0 #7c3455}
+  .list .btn.btn::before{color:#f7a8c4;text-shadow:none}
+  h1{text-shadow:3px 3px 0 #7c3455}
+}
